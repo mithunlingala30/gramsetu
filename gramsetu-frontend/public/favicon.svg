@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="GramSetu">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#43a047"/>
+      <stop offset="1" stop-color="#1f5f25"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <!-- sprout growing from the bridge -->
+  <path d="M32 40V25" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M32 32C23.500 32 20 26.500 20 19.500C28 19.500 32 24 32 32Z" fill="#fff"/>
+  <path d="M32 28C32 19.500 37 15 45.500 15C45.500 22.500 40.500 28 32 28Z" fill="#ffc83d"/>
+  <!-- arch bridge (setu) -->
+  <path fill="#fff" fill-rule="evenodd" d="M8 40H56V53C56 54.700 54.700 56 53 56H11C9.300 56 8 54.700 8 53ZM18 56V51A14 7.500 0 0 1 46 51V56Z"/>
+</svg>
